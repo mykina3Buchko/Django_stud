@@ -16,7 +16,17 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from mykolaapp.views import main
+from mykolaapp.views import t1
+from mykolaapp.views import article_main
+from mykolaapp.views import article
+
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('',main),
+    path('zxc/',t1),
+    path('article/',article_main),
+
+    
 ]
